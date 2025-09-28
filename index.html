@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Editor</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.0/fabric.min.js"></script>
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <button id="uploadBtn"><i class="fas fa-upload"></i> Upload Image</button>
+            <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+            <button id="addText"><i class="fas fa-font"></i> Add Text</button>
+            <button id="grayscale"><i class="fas fa-filter"></i> Grayscale</button>
+            <button id="sepia"><i class="fas fa-image"></i> Sepia</button>
+            <button id="saveImage"><i class="fas fa-download"></i> Save</button>
+        </div>
+        <div class="main">
+            <h1>Photo Editor</h1>
+            <canvas id="canvas" width="800" height="600"></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
